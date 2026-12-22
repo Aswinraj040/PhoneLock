@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PixelLock</string>
+    <string name="admin_description">
+        Allows Pixel Lock to lock your device when you tap the lock button.
+    </string>
+    <string name="widget_description">Allows Pixel Lock to lock your device when you tap the lock button</string>
+    <string name="accessibility_service_description">
+        PixelLock uses the Android screen-lock accessibility action when you tap its lock button. It does not read your screen content.
+    </string>
+</resources>
